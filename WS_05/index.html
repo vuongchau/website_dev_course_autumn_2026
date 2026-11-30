@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WS_05 - Responsive Layout</title>
+
+    <style>
+        .profile-image {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+        .responsive-image {
+        max-width: 100%;
+        height: auto;
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .grid-item {
+        background-color: lightskyblue;
+        padding: 20px;
+        text-align: center;
+        }
+        .flex-container {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        }
+
+        .box {
+        background-color: rgb(117, 145, 235);
+        padding: 20px;
+        text-align: center;
+        }
+        
+        .media-query-box {
+        padding: 20px;
+        text-align: center;
+        }
+
+        @media (max-width: 600px) {
+        .media-query-box {
+            background-color: lightcoral;
+        }
+        }
+
+        @media (min-width: 601px) {
+        .media-query-box {
+            background-color: lightblue;
+        }
+        }
+        /*Responsive Design*/
+        .responsive-container {
+        display: flex;
+         flex-wrap: wrap;
+        }
+        .column {
+            flex: 1;
+            padding: 10px;
+        }
+        .items-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        }
+
+        .items-row span {
+        padding: 8px 12px;
+        background-color: lightblue;
+        border-radius: 4px;
+        } 
+        @media (max-width: 600px) {
+            .column {
+                flex: 100%;
+            }
+        }
+        .responsive-nav .nav-list {
+        display: flex;
+       list-style: none;
+        gap: 16px;
+        }
+
+        .responsive-nav .menu-toggle {
+        display: none;
+        }
+
+        @media (max-width: 600px) {
+        .responsive-nav .nav-list {
+          display: none;
+        }
+
+        .responsive-nav .menu-toggle {
+          display: block;
+        }
+}
+    </style>
+</head>
+<body>
+<header>
+     <h1>Chau Vuong Website</h1>
+  <nav class="responsive-nav">
+    <button class="menu-toggle" type="button">☰ Menu</button>
+    <ul class="nav-list">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Project Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <section id="about">
+    <h2>About Me</h2>
+    <img src="CV PIC.jpg" alt="Profile Picture" class="profile-image">
+    <img src="laurea-logo.png" alt="Laurea Logo" class="responsive-image">
+    <p style="color: rgb(25, 104, 173);font-size: 18px;text-align: left;">I am a Salesforce Administrator with a passion for creating innovative solutions.</p>
+  </section>
+  <section id="projects">
+    <h2>My Project Portfolio</h2>
+    <p>This is examples of my projects in different IT Tools.</p>
+    <div class="flex-container">
+        <div class="box">Salesforce</div>
+        <div class="box">Excel</div>
+        <div class="box">Power BI</div>
+        </div>
+    <div class="grid-container">
+      <div class="grid-item">Salesforce Project</div>
+      <div class="grid-item">Excel Project</div>
+      <div class="grid-item">Power BI Project</div>
+      <div class="grid-item">Launching new Volunteer Management Portal in Salesforce</div>
+      <div class="grid-item">New Craven A Product Launch</div>
+      <div class="grid-item">New Pricing Dashboard</div>
+    </div>
+    <br>
+    
+    <a href="https://vimeo.com/1109064931" target="_blank" rel="noopener noreferrer">
+  Let's take a look of one of my Salesforce project demonstration video on Vimeo.
+</a>
+  </section>
+  
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>You can reach me at <a href="mailto:chau.vuong.sf@gmail.com">chau.vuong.sf@gmail.com</a></p>
+      </section>
+</main>
+<div class="media-query-box">Resize the window to see the effect</div>
+<h1>My core competencies</h1>
+<div class="responsive-container">
+    <div class="column">
+      <h2>IT Tools</h2>
+      <div class="items-row">
+            <span>Salesforce</span>
+            <span>Excel</span>
+            <span>Power BI</span>
+            <span>SQL</span>
+      </div>
+    </div>  
+    <div class="column">
+      <h2>Core Skills</h2>
+      <div class="items-row">
+       <span>Market research</span>
+        <span>Cross-functional coordination</span>
+        <span>Project Management</span>
+        <span>Organizing and Prioritizing</span>
+      </div>
+    </div>
+</div>
+<footer style="background-color: lightgray; text-align: center; padding: 10px;">
+  <p>Chau Vuong - Copyright 2026</p>
+</footer>
+</body>
+</html>
