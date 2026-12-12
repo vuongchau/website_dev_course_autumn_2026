@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taste of Asia | Home</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <!-- Bootstrap Navbar -->
+    <nav
+      class="navbar navbar-expand-lg site-navbar"
+      data-bs-theme="light"
+      aria-label="Primary"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">
+          <img
+            src="Logo%20Website.png"
+            alt="Taste of Asia Cuisine"
+            class="site-logo"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="vietnam.html">Vietnam's cuisine</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="thailand.html">Thailand's cuisine</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="korea.html">Korea's cuisine</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!--Hero Section-->
+    <header class="hero-section text-center">
+      <div class="container">
+        <p class="hero-intro">Welcome to Taste of Asia</p>
+        <h1 class="display-5 fw-bold">Discover the Flavours of Asia</h1>
+        <p class="lead">
+          Explore the authentic recipes from Vietnam, Thailand, and Korea's
+          cuisine.
+        </p>
+        <a class="btn btn-lg hero-button" href="vietnam.html">
+          Explore Vietnamese cuisine
+        </a>
+        <a class="btn btn-lg hero-button" href="thailand.html">
+          Explore Thai cuisine
+        </a>
+        <a class="btn btn-lg hero-button" href="korea.html">
+          Explore Korean cuisine
+        </a>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <!--About Section-->
+      <section class="about-section">
+        <div class="container">
+          <h2 class="about-title">About Us</h2>
+          <p class="about-description">
+            <strong>Taste of Asia</strong> is a  recipe website created for <em>food lovers</em> who
+            want to discover the delicious flavors of
+            <strong>Asian cuisine</strong> with the world. The website shares
+            recipes, ingredients, and cultural information.
+          </p>
+        </div>
+      </section>
+
+      <!-- Food Bootstrap Carousel with caption-->
+      <div class="food-carousel-section">
+        <h2 class="visually-hidden" id="featured-dishes-title">
+          Featured dishes
+        </h2>
+        <div
+          id="carouselExampleAutoplaying"
+          class="carousel slide food-carousel"
+          role="region"
+          aria-roledescription="carousel"
+          aria-labelledby="featured-dishes-title"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                src="Beef%20Pho.jpg"
+                class="d-block w-100"
+                alt="Vietnamese beef pho"
+              />
+              <div class="carousel-caption">
+                <h3>Pho Bo</h3>
+                <p>Vietnamese beef noodle soup</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="cha%20gio.jpg"
+                class="d-block w-100"
+                alt="Vietnamese fried spring rolls"
+              />
+              <div class="carousel-caption">
+                <h3>Cha Gio</h3>
+                <p>Crispy Vietnamese spring rolls</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="goi%20cuon.jpg"
+                class="d-block w-100"
+                alt="Vietnamese fresh spring rolls"
+              />
+              <div class="carousel-caption">
+                <h3>Goi Cuon</h3>
+                <p>Refreshing Vietnamese summer rolls</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="japchae.jpg"
+                class="d-block w-100"
+                alt="Korean japchae glass noodles"
+              />
+              <div class="carousel-caption">
+                <h3>Korean Japchae</h3>
+                <p>Korean glass noodles with vegetables</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="korea%20grill%20meat.jpg"
+                class="d-block w-100"
+                alt="Korean grilled meat"
+              />
+              <div class="carousel-caption">
+                <h3>Korean Grilled Meat</h3>
+                <p>Delicious Korean grilled meats</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="korean%20fried%20chic.jpeg"
+                class="d-block w-100"
+                alt="Korean fried chicken"
+              />
+              <div class="carousel-caption">
+                <h3>Korean Fried Chicken</h3>
+                <p>Spicy Korean fried chicken</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="pad%20thai.jpg"
+                class="d-block w-100"
+                alt="Thai pad thai noodles"
+              />
+              <div class="carousel-caption">
+                <h3>Pad Thai</h3>
+                <p>Thai stir-fried noodles</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="tom%20yum.jpg"
+                class="d-block w-100"
+                alt="Thai tom yum soup"
+              />
+              <div class="carousel-caption">
+                <h3>Thai Tom Yum</h3>
+                <p>Thai sour and spicy soup</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="Thai%20Green%20Curry.jpg"
+                class="d-block w-100"
+                alt="Thai green curry"
+              />
+              <div class="carousel-caption">
+                <h3>Thai Green Curry</h3>
+                <p>Delicious Thai green curry</p>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Featured Country Cards -->
+      <section class="country-section" aria-labelledby="country-section-title">
+        <div class="container">
+          <h2 id="country-section-title" class="country-section-title">
+            Explore Asia Cuisines
+          </h2>
+          <div class="country-grid">
+            <article class="country-card">
+              <img
+                src="cha gio.jpg"
+                alt="A plate of Vietnamese cha gio (spring rolls)"
+                class="country-card-image"
+              />
+              <div class="country-card-content">
+                <h3>Vietnam</h3>
+                <p>
+                  Fresh herbs, noodles, and balanced flavors make Vietnamese
+                  cuisine vibrant and comforting.
+                </p>
+                <a class="country-card-button" href="vietnam.html"
+                  >View recipes</a
+                >
+              </div>
+            </article>
+            <article class="country-card">
+              <img
+                src="tom yum.jpg"
+                alt="A serving of Thai tom yum soup"
+                class="country-card-image"
+              />
+              <div class="country-card-content">
+                <h3>Thailand</h3>
+                <p>
+                  Discover fragrant soups, lively spices, and the balance of
+                  sweet, sour, salty, and spicy.
+                </p>
+                <a class="country-card-button" href="thailand.html"
+                  >View recipes</a
+                >
+              </div>
+            </article>
+            <article class="country-card">
+              <img
+                src="japchae.jpg"
+                alt="Korean japchae glass noodles with vegetables"
+                class="country-card-image"
+              />
+              <div class="country-card-content">
+                <h3>Korea</h3>
+                <p>
+                  Enjoy bold, savory dishes, fermented flavors, and much-loved
+                  Korean comfort food.
+                </p>
+                <a class="country-card-button" href="korea.html"
+                  >View recipes</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Popular Dishes Gallery with hover zoom effect -->
+      <section
+        class="dish-gallery-section"
+        aria-labelledby="dish-gallery-title"
+      >
+        <div class="container">
+          <h2 id="dish-gallery-title" class="country-section-title">
+            Popular Dishes
+          </h2>
+          <div class="dish-gallery">
+            <figure class="dish-gallery-card">
+              <div class="dish-gallery-image-wrap">
+                <img
+                  src="Beef%20Pho.jpg"
+                  alt="Vietnamese beef pho with noodles and herbs"
+                  class="dish-gallery-image"
+                />
+              </div>
+              <figcaption>Pho</figcaption>
+            </figure>
+            <figure class="dish-gallery-card">
+              <div class="dish-gallery-image-wrap">
+                <img
+                  src="pad%20thai.jpg"
+                  alt="Thai pad thai noodles"
+                  class="dish-gallery-image"
+                />
+              </div>
+              <figcaption>Pad Thai</figcaption>
+            </figure>
+            <figure class="dish-gallery-card">
+              <div class="dish-gallery-image-wrap">
+                <img
+                  src="bibimbap.jpg"
+                  alt="Korean bibimbap rice bowl"
+                  class="dish-gallery-image"
+                />
+              </div>
+              <figcaption>Bibimbap</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <!-- Newsletter subscription form -->
+      <section class="newsletter-section" aria-labelledby="newsletter-title">
+        <div class="container">
+          <h2 id="newsletter-title">Subscribe to our newsletter</h2>
+          <form class="contact-form">
+            <div class="contact-form-field">
+              <label for="name">Name (required):</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="contact-form-field">
+              <label for="email">Email (required):</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <input type="submit" value="Submit" />
+          </form>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer class="site-footer">
+      <p>&copy; 2026 Taste of Asia</p>
+      <p>Created by Chau Vuong</p>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taste of Korea | Taste of Asia</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <nav
+      class="navbar navbar-expand-lg site-navbar"
+      data-bs-theme="light"
+      aria-label="Primary"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">
+          <img
+            src="Logo%20Website.png"
+            alt="Taste of Asia Cuisine"
+            class="site-logo"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="vietnam.html">Vietnam's cuisine</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="thailand.html">Thailand's cuisine</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="korea.html">
+                Korea's cuisine
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main id="main-content" tabindex="-1">
+      <header class="cuisine-hero">
+        <div class="cuisine-hero-inner">
+          <div class="cuisine-hero-copy">
+            <p class="cuisine-hero-welcome">WELCOME TO KOREAN CUISINE</p>
+            <h1>Discover the Flavours of Korea</h1>
+            <p class="cuisine-hero-description">
+              Explore Korean cooking through colourful Bibimbap, smoky Korean
+              BBQ beef, and crisp, spicy Korean fried chicken.
+            </p>
+            <a class="cuisine-hero-button" href="#recipes">Explore Recipes</a>
+          </div>
+          <div class="cuisine-hero-gallery">
+            <img
+              class="cuisine-hero-photo cuisine-hero-photo-main"
+              src="bibimbap.jpg"
+              alt="Korean Bibimbap with rice, vegetables, and egg"
+            />
+            <img
+              class="cuisine-hero-photo"
+              src="korea%20grill%20meat.jpg"
+              alt="Korean grilled marinated beef"
+            />
+            <img
+              class="cuisine-hero-photo"
+              src="korean%20fried%20chic.jpeg"
+              alt="Crispy Korean fried chicken"
+            />
+          </div>
+        </div>
+      </header>
+
+      <section
+        class="recipe-overview"
+        id="recipes"
+        aria-labelledby="recipe-overview-title"
+      >
+        <h2 id="recipe-overview-title">Explore Korean Recipes</h2>
+        <div class="recipe-card-grid">
+          <article class="recipe-card">
+            <img
+              class="recipe-card-image"
+              src="bibimbap.jpg"
+              alt="Bibimbap rice bowl topped with vegetables and egg"
+            />
+            <div class="recipe-card-content">
+              <h3>Bibimbap</h3>
+              <p class="recipe-card-description">
+                Rice topped with seasoned vegetables, beef, egg, and gochujang.
+              </p>
+              <p class="recipe-card-meta"><strong>Difficulty:</strong> Medium</p>
+              <p class="recipe-card-meta"><strong>Type:</strong> Mixed rice bowl</p>
+              <a class="recipe-card-button" href="#bibimbap-recipe">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card">
+            <img
+              class="recipe-card-image"
+              src="korea%20grill%20meat.jpg"
+              alt="Korean BBQ beef grilled with green onions"
+            />
+            <div class="recipe-card-content">
+              <h3>Korean BBQ Beef</h3>
+              <p class="recipe-card-description">
+                Thinly sliced beef grilled with a savoury-sweet marinade.
+              </p>
+              <p class="recipe-card-meta"><strong>Difficulty:</strong> Easy</p>
+              <p class="recipe-card-meta"><strong>Type:</strong> Grilled beef</p>
+              <a class="recipe-card-button" href="#korean-bbq-recipe">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card">
+            <img
+              class="recipe-card-image"
+              src="korean%20fried%20chic.jpeg"
+              alt="Korean fried chicken coated in a spicy glaze"
+            />
+            <div class="recipe-card-content">
+              <h3>Korean Fried Chicken</h3>
+              <p class="recipe-card-description">
+                Crunchy chicken pieces coated in a sweet and spicy sauce.
+              </p>
+              <p class="recipe-card-meta"><strong>Difficulty:</strong> Medium</p>
+              <p class="recipe-card-meta"><strong>Type:</strong> Fried chicken</p>
+              <a class="recipe-card-button" href="#korean-chicken-recipe">View Recipe</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="recipe-comparison"
+        aria-labelledby="recipe-comparison-title"
+      >
+        <h2 id="recipe-comparison-title">Which Korean Dish Should You Try?</h2>
+        <div
+          class="recipe-comparison-scroll"
+          role="region"
+          aria-label="Korean dish comparison table"
+          tabindex="0"
+        >
+          <table class="recipe-comparison-table">
+            <caption class="visually-hidden">
+              Korean dishes compared by cooking method, main ingredients, and difficulty
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Dish</th>
+                <th scope="col">Cooking Method</th>
+                <th scope="col">Main Ingredients</th>
+                <th scope="col">Difficulty</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Bibimbap</th>
+                <td>Cooking and assembling</td>
+                <td>Rice, beef, vegetables, egg</td>
+                <td>Medium</td>
+              </tr>
+              <tr>
+                <th scope="row">Korean BBQ Beef</th>
+                <td>Grilling</td>
+                <td>Beef, soy sauce, garlic, sesame</td>
+                <td>Easy</td>
+              </tr>
+              <tr>
+                <th scope="row">Korean Fried Chicken</th>
+                <td>Double-frying</td>
+                <td>Chicken, starch, gochujang</td>
+                <td>Medium</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section
+        class="recipe-details"
+        aria-labelledby="recipe-details-title"
+      >
+        <h2 class="visually-hidden" id="recipe-details-title">
+          Detailed Korean Recipes
+        </h2>
+        <article class="recipe-detail" id="bibimbap-recipe">
+          <div class="recipe-detail-layout">
+            <div class="recipe-detail-photo">
+              <img src="bibimbap.jpg" alt="Bibimbap with beef, rice, vegetables, and egg" />
+            </div>
+            <div class="recipe-detail-content">
+              <h3>Bibimbap: Korean Mixed Rice Bowl</h3>
+              <p>
+                Bibimbap brings warm rice together with individually seasoned
+                vegetables, beef, a fried egg, and a spoonful of gochujang.
+              </p>
+              <ul class="recipe-facts">
+                <li><strong>Preparation:</strong> 25 minutes</li>
+                <li><strong>Cooking:</strong> 20 minutes</li>
+                <li><strong>Servings:</strong> 4</li>
+                <li><strong>Difficulty:</strong> Medium</li>
+              </ul>
+              <h4>Ingredients</h4>
+              <ul>
+                <li>4 bowls cooked short-grain rice</li>
+                <li>250 g thinly sliced beef</li>
+                <li>1 carrot and 1 small zucchini, cut into thin strips</li>
+                <li>150 g spinach and 150 g bean sprouts</li>
+                <li>4 eggs</li>
+                <li>2 tablespoons soy sauce, 1 teaspoon sugar, and 1 clove garlic</li>
+                <li>3 tablespoons gochujang, 1 tablespoon sesame oil, and sesame seeds</li>
+                <li>Neutral oil for cooking</li>
+              </ul>
+              <h4>Cooking instructions</h4>
+              <ol>
+                <li>
+                  Cook the rice. Stir gochujang with a little water and half
+                  the sesame oil to make a spoonable sauce.
+                </li>
+                <li>
+                  Blanch the spinach and bean sprouts separately, drain, and
+                  season each lightly with sesame oil.
+                </li>
+                <li>
+                  Quickly sauté the carrot and zucchini separately until just
+                  tender. Keep the vegetables in separate piles.
+                </li>
+                <li>
+                  Season the beef with soy sauce, sugar, garlic, and remaining
+                  sesame oil, then cook in a hot pan until browned.
+                </li>
+                <li>
+                  Fry the eggs. Divide rice among bowls and arrange vegetables
+                  and beef on top. Finish with egg, gochujang sauce, and sesame
+                  seeds; mix before eating.
+                </li>
+              </ol>
+            </div>
+          </div>
+        </article>
+        <article class="recipe-detail" id="korean-bbq-recipe">
+          <div class="recipe-detail-layout">
+            <div class="recipe-detail-photo">
+              <img
+                src="korea%20grill%20meat.jpg"
+                alt="Korean-style grilled beef with sesame and green onion"
+              />
+            </div>
+            <div class="recipe-detail-content">
+              <h3>Korean BBQ Beef (Bulgogi)</h3>
+              <p>
+                Thin slices of beef soak up a garlic, soy, and pear marinade
+                before being quickly grilled and served with rice or lettuce.
+              </p>
+              <ul class="recipe-facts">
+                <li><strong>Preparation:</strong> 40 minutes, including marinating</li>
+                <li><strong>Cooking:</strong> 10 minutes</li>
+                <li><strong>Servings:</strong> 4</li>
+                <li><strong>Difficulty:</strong> Easy</li>
+              </ul>
+              <h4>Ingredients</h4>
+              <ul>
+                <li>600 g thinly sliced beef</li>
+                <li>3 tablespoons soy sauce and 1 tablespoon brown sugar</li>
+                <li>1 tablespoon sesame oil and 2 cloves minced garlic</li>
+                <li>½ Asian pear, finely grated</li>
+                <li>2 green onions, sliced, and 1 tablespoon sesame seeds</li>
+                <li>Rice and lettuce leaves, to serve</li>
+              </ul>
+              <h4>Cooking instructions</h4>
+              <ol>
+                <li>
+                  Mix soy sauce, sugar, sesame oil, garlic, and grated pear.
+                  Toss the beef in the mixture and chill for 30 minutes.
+                </li>
+                <li>
+                  Heat a grill pan or barbecue until hot. Cook the beef in
+                  uncrowded batches, turning once, until browned and cooked.
+                </li>
+                <li>
+                  Scatter green onions and sesame seeds over the beef. Serve
+                  with rice and lettuce leaves.
+                </li>
+              </ol>
+            </div>
+          </div>
+        </article>
+        <article class="recipe-detail" id="korean-chicken-recipe">
+          <div class="recipe-detail-layout">
+            <div class="recipe-detail-photo">
+              <img
+                src="korean%20fried%20chic.jpeg"
+                alt="Crispy Korean fried chicken tossed in a red glaze"
+              />
+            </div>
+            <div class="recipe-detail-content">
+              <h3>Korean Fried Chicken</h3>
+              <p>
+                Chicken is fried until crisp, then coated in a quick gochujang
+                glaze for a sweet, savoury, and spicy finish.
+              </p>
+              <ul class="recipe-facts">
+                <li><strong>Preparation:</strong> 20 minutes</li>
+                <li><strong>Cooking:</strong> 25 minutes</li>
+                <li><strong>Servings:</strong> 4</li>
+                <li><strong>Difficulty:</strong> Medium</li>
+              </ul>
+              <h4>Ingredients</h4>
+              <ul>
+                <li>1 kg chicken wings, patted dry</li>
+                <li>¾ cup potato starch and ½ teaspoon salt</li>
+                <li>Neutral oil for frying</li>
+                <li>2 tablespoons gochujang and 2 tablespoons honey</li>
+                <li>1 tablespoon soy sauce, 1 clove garlic, and 1 tablespoon rice vinegar</li>
+                <li>Sesame seeds and sliced green onion, to serve</li>
+              </ul>
+              <h4>Cooking instructions</h4>
+              <ol>
+                <li>
+                  Toss the chicken with salt, then coat each piece in potato
+                  starch and shake off excess.
+                </li>
+                <li>
+                  Fry in batches at 170°C until cooked through. Rest the
+                  chicken briefly, then fry again at 185°C until crisp and
+                  golden. Ensure the thickest pieces reach 74°C inside.
+                </li>
+                <li>
+                  Warm gochujang, honey, soy sauce, garlic, and vinegar in a
+                  small pan until smooth.
+                </li>
+                <li>
+                  Toss the hot chicken with the glaze. Finish with sesame seeds
+                  and green onion and serve promptly.
+                </li>
+              </ol>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>&copy; 2026 Taste of Asia</p>
+      <p>Created by Chau Vuong</p>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taste of Thailand | Taste of Asia</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <nav
+      class="navbar navbar-expand-lg site-navbar"
+      data-bs-theme="light"
+      aria-label="Primary"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">
+          <img
+            src="Logo%20Website.png"
+            alt="Taste of Asia Cuisine"
+            class="site-logo"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="vietnam.html">Vietnam's cuisine</a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="thailand.html"
+              >
+                Thailand's cuisine
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="korea.html">Korea's cuisine</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main id="main-content" tabindex="-1">
+      <header class="cuisine-hero">
+        <div class="cuisine-hero-inner">
+          <div class="cuisine-hero-copy">
+            <p class="cuisine-hero-welcome">WELCOME TO THAI CUISINE</p>
+            <h1>Discover the Flavours of Thailand</h1>
+            <p class="cuisine-hero-description">
+              Explore the balance of sweet, sour, salty, and spicy flavours in
+              Pad Thai, Thai green curry, and Tom Yum soup.
+            </p>
+            <a class="cuisine-hero-button" href="#recipes">Explore Recipes</a>
+          </div>
+          <div class="cuisine-hero-gallery">
+            <img
+              class="cuisine-hero-photo cuisine-hero-photo-main"
+              src="pad%20thai.jpg"
+              alt="A plate of Thai Pad Thai noodles"
+            />
+            <img
+              class="cuisine-hero-photo"
+              src="Thai%20Green%20Curry.jpg"
+              alt="Thai green curry with vegetables"
+            />
+            <img
+              class="cuisine-hero-photo"
+              src="tom%20yum.jpg"
+              alt="A bowl of Thai Tom Yum soup"
+            />
+          </div>
+        </div>
+      </header>
+
+      <section
+        class="recipe-overview"
+        id="recipes"
+        aria-labelledby="recipe-overview-title"
+      >
+        <h2 id="recipe-overview-title">Explore Thai Recipes</h2>
+        <div class="recipe-card-grid">
+          <article class="recipe-card">
+            <img
+              class="recipe-card-image"
+              src="pad%20thai.jpg"
+              alt="A plate of Pad Thai with noodles and lime"
+            />
+            <div class="recipe-card-content">
+              <h3>Pad Thai</h3>
+              <p class="recipe-card-description">
+                Tangy stir-fried rice noodles with shrimp, egg, and peanuts.
+              </p>
+              <p class="recipe-card-meta"><strong>Difficulty:</strong> Medium</p>
+              <p class="recipe-card-meta"><strong>Type:</strong> Stir-fried noodles</p>
+              <a class="recipe-card-button" href="#pad-thai-recipe">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card">
+            <img
+              class="recipe-card-image"
+              src="Thai%20Green%20Curry.jpg"
+              alt="Thai green curry served with rice"
+            />
+            <div class="recipe-card-content">
+              <h3>Thai Green Curry</h3>
+              <p class="recipe-card-description">
+                Fragrant coconut curry with chicken, vegetables, and basil.
+              </p>
+              <p class="recipe-card-meta"><strong>Difficulty:</strong> Medium</p>
+              <p class="recipe-card-meta"><strong>Type:</strong> Coconut curry</p>
+              <a class="recipe-card-button" href="#green-curry-recipe">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card">
+            <img
+              class="recipe-card-image"
+              src="tom%20yum.jpg"
+              alt="Tom Yum soup with shrimp and herbs"
+            />
+            <div class="recipe-card-content">
+              <h3>Tom Yum Soup</h3>
+              <p class="recipe-card-description">
+                Bright, hot-and-sour broth with shrimp and aromatic herbs.
+              </p>
+              <p class="recipe-card-meta"><strong>Difficulty:</strong> Easy</p>
+              <p class="recipe-card-meta"><strong>Type:</strong> Hot-and-sour soup</p>
+              <a class="recipe-card-button" href="#tom-yum-recipe">View Recipe</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="recipe-comparison"
+        aria-labelledby="recipe-comparison-title"
+      >
+        <h2 id="recipe-comparison-title">Which Thai Dish Should You Try?</h2>
+        <div
+          class="recipe-comparison-scroll"
+          role="region"
+          aria-label="Thai dish comparison table"
+          tabindex="0"
+        >
+          <table class="recipe-comparison-table">
+            <caption class="visually-hidden">
+              Thai dishes compared by cooking method, main ingredients, and difficulty
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Dish</th>
+                <th scope="col">Cooking Method</th>
+                <th scope="col">Main Ingredients</th>
+                <th scope="col">Difficulty</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Pad Thai</th>
+                <td>Stir-frying</td>
+                <td>Rice noodles, shrimp, egg, peanuts</td>
+                <td>Medium</td>
+              </tr>
+              <tr>
+                <th scope="row">Thai Green Curry</th>
+                <td>Simmering</td>
+                <td>Curry paste, coconut milk, chicken, vegetables</td>
+                <td>Medium</td>
+              </tr>
+              <tr>
+                <th scope="row">Tom Yum</th>
+                <td>Simmering</td>
+                <td>Shrimp, lemongrass, lime, mushrooms</td>
+                <td>Easy</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section
+        class="recipe-details"
+        aria-labelledby="recipe-details-title"
+      >
+        <h2 class="visually-hidden" id="recipe-details-title">
+          Detailed Thai Recipes
+        </h2>
+        <article class="recipe-detail" id="pad-thai-recipe">
+          <div class="recipe-detail-layout">
+            <div class="recipe-detail-photo">
+              <img src="pad%20thai.jpg" alt="Pad Thai rice noodles with shrimp and lime" />
+            </div>
+            <div class="recipe-detail-content">
+              <h3>Pad Thai: Thai Stir-Fried Noodles</h3>
+              <p>
+                Rice noodles are tossed in a tangy tamarind sauce with shrimp,
+                tofu, egg, and crunchy toppings.
+              </p>
+              <ul class="recipe-facts">
+                <li><strong>Preparation:</strong> 25 minutes</li>
+                <li><strong>Cooking:</strong> 15 minutes</li>
+                <li><strong>Servings:</strong> 4</li>
+                <li><strong>Difficulty:</strong> Medium</li>
+              </ul>
+              <h4>Ingredients</h4>
+              <ul>
+                <li>200 g flat rice noodles</li>
+                <li>200 g peeled shrimp and 150 g firm tofu, cubed</li>
+                <li>2 eggs and 2 cloves garlic, finely chopped</li>
+                <li>
+                  2 tablespoons tamarind paste, 2 tablespoons fish sauce, and
+                  1 tablespoon brown sugar
+                </li>
+                <li>2 green onions, chopped, and 1 cup bean sprouts</li>
+                <li>2 tablespoons crushed peanuts, lime wedges, and chili flakes</li>
+                <li>2 tablespoons neutral cooking oil</li>
+              </ul>
+              <h4>Cooking instructions</h4>
+              <ol>
+                <li>Soak the noodles in warm water until pliable, then drain.</li>
+                <li>
+                  Stir the tamarind, fish sauce, and sugar together until the
+                  sugar dissolves.
+                </li>
+                <li>
+                  Heat oil in a wok. Cook the tofu and shrimp, add the garlic,
+                  then push everything aside and scramble the eggs.
+                </li>
+                <li>
+                  Add noodles and sauce. Toss until the noodles are tender and
+                  coated, then stir in green onions and bean sprouts.
+                </li>
+                <li>Serve with peanuts, lime, and chili to taste.</li>
+              </ol>
+            </div>
+          </div>
+        </article>
+        <article class="recipe-detail" id="green-curry-recipe">
+          <div class="recipe-detail-layout">
+            <div class="recipe-detail-photo">
+              <img
+                src="Thai%20Green%20Curry.jpg"
+                alt="Bowl of Thai green curry with vegetables"
+              />
+            </div>
+            <div class="recipe-detail-content">
+              <h3>Thai Green Curry</h3>
+              <p>
+                Green curry paste, coconut milk, and fresh basil make a
+                fragrant sauce for tender chicken and vegetables.
+              </p>
+              <ul class="recipe-facts">
+                <li><strong>Preparation:</strong> 20 minutes</li>
+                <li><strong>Cooking:</strong> 25 minutes</li>
+                <li><strong>Servings:</strong> 4</li>
+                <li><strong>Difficulty:</strong> Medium</li>
+              </ul>
+              <h4>Ingredients</h4>
+              <ul>
+                <li>400 g boneless chicken, cut into bite-sized pieces</li>
+                <li>2 tablespoons Thai green curry paste</li>
+                <li>400 ml coconut milk and 150 ml chicken stock</li>
+                <li>1 small eggplant and 1 bell pepper, sliced</li>
+                <li>1 tablespoon fish sauce and 1 teaspoon brown sugar</li>
+                <li>A handful of Thai basil leaves</li>
+                <li>Steamed jasmine rice, to serve</li>
+              </ul>
+              <h4>Cooking instructions</h4>
+              <ol>
+                <li>
+                  Warm a few spoonfuls of coconut milk in a saucepan. Stir in
+                  the curry paste and cook briefly until fragrant.
+                </li>
+                <li>Add the chicken and stir to coat it with the curry paste.</li>
+                <li>
+                  Pour in the remaining coconut milk and stock. Simmer gently
+                  until the chicken is nearly cooked through.
+                </li>
+                <li>
+                  Add eggplant and bell pepper. Simmer until the vegetables
+                  soften and the chicken is fully cooked.
+                </li>
+                <li>
+                  Season with fish sauce and sugar. Stir in basil and serve
+                  with jasmine rice.
+                </li>
+              </ol>
+            </div>
+          </div>
+        </article>
+        <article class="recipe-detail" id="tom-yum-recipe">
+          <div class="recipe-detail-layout">
+            <div class="recipe-detail-photo">
+              <img src="tom%20yum.jpg" alt="Tom Yum shrimp soup with herbs and mushrooms" />
+            </div>
+            <div class="recipe-detail-content">
+              <h3>Tom Yum: Thai Hot-and-Sour Soup</h3>
+              <p>
+                This clear, lively soup combines shrimp and mushrooms with
+                fragrant lemongrass, lime, and chili.
+              </p>
+              <ul class="recipe-facts">
+                <li><strong>Preparation:</strong> 15 minutes</li>
+                <li><strong>Cooking:</strong> 20 minutes</li>
+                <li><strong>Servings:</strong> 4</li>
+                <li><strong>Difficulty:</strong> Easy</li>
+              </ul>
+              <h4>Ingredients</h4>
+              <ul>
+                <li>500 g peeled shrimp and 150 g sliced mushrooms</li>
+                <li>1 litre chicken or seafood stock</li>
+                <li>2 lemongrass stalks, bruised and cut into pieces</li>
+                <li>5 slices galangal and 4 kaffir lime leaves</li>
+                <li>2 tablespoons fish sauce and 2 tablespoons lime juice</li>
+                <li>1 teaspoon chili paste, or more to taste</li>
+                <li>2 tomatoes, cut into wedges, and chopped cilantro</li>
+              </ul>
+              <h4>Cooking instructions</h4>
+              <ol>
+                <li>
+                  Bring the stock to a simmer with lemongrass, galangal, and
+                  lime leaves. Let the aromatics steep for 5 minutes.
+                </li>
+                <li>Add mushrooms and tomatoes; simmer until nearly tender.</li>
+                <li>
+                  Add shrimp and cook just until pink and opaque.
+                </li>
+                <li>
+                  Remove from heat. Season with fish sauce, lime juice, and
+                  chili paste. Finish with cilantro and serve hot.
+                </li>
+              </ol>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>&copy; 2026 Taste of Asia</p>
+      <p>Created by Chau Vuong</p>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

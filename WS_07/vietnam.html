@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taste of Vietnam | Taste of Asia</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <!-- Bootstrap Navbar -->
+    <nav
+      class="navbar navbar-expand-lg site-navbar"
+      data-bs-theme="light"
+      aria-label="Primary"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">
+          <img
+            src="Logo%20Website.png"
+            alt="Taste of Asia Cuisine"
+            class="site-logo"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="vietnam.html"
+              >
+                Vietnam's cuisine
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="thailand.html">Thailand's cuisine</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="korea.html">Korea's cuisine</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main id="main-content" tabindex="-1">
+      <!--Hero Section-->
+      <header class="cuisine-hero">
+        <div class="cuisine-hero-inner">
+          <div class="cuisine-hero-copy">
+            <p class="cuisine-hero-welcome">WELCOME TO VIETNAMESE CUISINE</p>
+            <h1>Discover the Flavours of Vietnam</h1>
+            <p class="cuisine-hero-description">
+              Explore the fresh ingredients, aromatic herbs, and distinctive
+              flavours of Vietnamese cooking. Discover three popular dishes: Phở
+              Bò (Beef Noodle Soup), Chả Giò (Crispy Spring Rolls), and Gỏi Cuốn
+              (Fresh Summer Rolls).
+            </p>
+            <a class="cuisine-hero-button" href="#recipes">Explore Recipes</a>
+          </div>
+          <div class="cuisine-hero-gallery">
+            <img
+              class="cuisine-hero-photo cuisine-hero-photo-main"
+              src="Beef%20Pho.jpg"
+              alt="A bowl of Vietnamese Phở Bò beef noodle soup"
+            />
+            <img
+              class="cuisine-hero-photo"
+              src="cha%20gio.jpg"
+              alt="Golden crispy Vietnamese Chả Giò spring rolls"
+            />
+            <img
+              class="cuisine-hero-photo"
+              src="goi%20cuon.jpg"
+              alt="Fresh Vietnamese Gỏi Cuốn summer rolls"
+            />
+          </div>
+        </div>
+      </header>
+
+      <!--Recipes Overview Section-->
+      <section
+        class="recipe-overview"
+        id="recipes"
+        aria-labelledby="recipe-overview-title"
+      >
+        <h2 id="recipe-overview-title">Explore Vietnamese Recipes</h2>
+        <div class="recipe-card-grid">
+          <article class="recipe-card">
+            <img
+              class="recipe-card-image"
+              src="Beef%20Pho.jpg"
+              alt="A bowl of Phở Bò beef noodle soup"
+            />
+            <div class="recipe-card-content">
+              <h3>Phở Bò</h3>
+              <p class="recipe-card-description">
+                Aromatic beef noodle soup with herbs and spices.
+              </p>
+              <p class="recipe-card-meta">
+                <strong>Difficulty:</strong> Medium
+              </p>
+              <p class="recipe-card-meta"><strong>Type:</strong> Noodle soup</p>
+              <a class="recipe-card-button" href="#pho-bo-recipe"
+                >View Recipe</a
+              >
+            </div>
+          </article>
+          <article class="recipe-card">
+            <img
+              class="recipe-card-image"
+              src="cha%20gio.jpg"
+              alt="Golden crispy Chả Giò spring rolls"
+            />
+            <div class="recipe-card-content">
+              <h3>Chả Giò</h3>
+              <p class="recipe-card-description">
+                Crispy fried spring rolls with savory filling.
+              </p>
+              <p class="recipe-card-meta">
+                <strong>Difficulty:</strong> Medium
+              </p>
+              <p class="recipe-card-meta">
+                <strong>Type:</strong> Fried spring roll
+              </p>
+              <a class="recipe-card-button" href="#cha-gio-recipe"
+                >View Recipe</a
+              >
+            </div>
+          </article>
+          <article class="recipe-card">
+            <img
+              class="recipe-card-image"
+              src="goi%20cuon.jpg"
+              alt="Fresh Gỏi Cuốn rice paper rolls"
+            />
+            <div class="recipe-card-content">
+              <h3>Gỏi Cuốn</h3>
+              <p class="recipe-card-description">
+                Fresh rice paper rolls with shrimp, noodles, and herbs.
+              </p>
+              <p class="recipe-card-meta"><strong>Difficulty:</strong> Easy</p>
+              <p class="recipe-card-meta">
+                <strong>Type:</strong> Fresh spring roll
+              </p>
+              <a class="recipe-card-button" href="#goi-cuon-recipe"
+                >View Recipe</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- Recipe Comparison Table Section -->
+      <section
+        class="recipe-comparison"
+        aria-labelledby="recipe-comparison-title"
+      >
+        <h2 id="recipe-comparison-title">
+          Which Vietnamese Dish Should You Try?
+        </h2>
+        <div
+          class="recipe-comparison-scroll"
+          role="region"
+          aria-label="Vietnamese dish comparison table"
+          tabindex="0"
+        >
+          <table class="recipe-comparison-table">
+            <caption class="visually-hidden">
+              Vietnamese dishes compared by cooking method, main ingredients,
+              and difficulty
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Dish</th>
+                <th scope="col">Cooking Method</th>
+                <th scope="col">Main Ingredients</th>
+                <th scope="col">Difficulty</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Phở Bò</th>
+                <td>Simmering</td>
+                <td>Beef, rice noodles, herbs</td>
+                <td>Medium</td>
+              </tr>
+              <tr>
+                <th scope="row">Chả Giò</th>
+                <td>Frying</td>
+                <td>Meat, vegetables, wrappers</td>
+                <td>Medium</td>
+              </tr>
+              <tr>
+                <th scope="row">Gỏi Cuốn</th>
+                <td>Fresh rolling</td>
+                <td>Shrimp, noodles, herbs</td>
+                <td>Easy</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Recipe Details Section -->
+      <section class="recipe-details" aria-labelledby="recipe-details-title">
+        <h2 class="visually-hidden" id="recipe-details-title">
+          Detailed Vietnamese Recipes
+        </h2>
+        <article
+          class="recipe-detail"
+          id="pho-bo-recipe"
+          aria-labelledby="pho-bo-title"
+        >
+          <div class="recipe-detail-layout">
+            <div class="recipe-detail-photo">
+              <img
+                src="Beef%20Pho.jpg"
+                alt="A bowl of Phở Bò with beef, rice noodles, and fresh herbs"
+              />
+            </div>
+            <div class="recipe-detail-content">
+              <h3 id="pho-bo-title">Phở Bò: Vietnamese Beef Noodle Soup</h3>
+              <p>
+                Phở Bò is a Vietnamese noodle soup made with beef broth, rice
+                noodles, aromatic spices, and fresh herbs. It is commonly
+                enjoyed as a comforting meal throughout the day.
+              </p>
+              <ul class="recipe-facts">
+                <li><strong>Preparation:</strong> 25 minutes</li>
+                <li><strong>Cooking:</strong> 2 hours 40 minutes</li>
+                <li><strong>Servings:</strong> 4</li>
+                <li><strong>Difficulty:</strong> Medium</li>
+              </ul>
+              <h4>Ingredients</h4>
+              <ul>
+                <li>1.5 kg beef bones and 2.5 litres water</li>
+                <li>
+                  1 onion, halved, and a 10 cm piece of fresh ginger, halved
+                </li>
+                <li>
+                  2 star anise, 1 cinnamon stick, and 1 tablespoon coriander
+                  seeds
+                </li>
+                <li>
+                  2 tablespoons fish sauce, plus salt and a little sugar to
+                  taste
+                </li>
+                <li>400 g flat rice noodles</li>
+                <li>300 g beef sirloin, thinly sliced</li>
+                <li>
+                  To serve: bean sprouts, Thai basil, cilantro, lime wedges,
+                  sliced chili, and sliced green onions
+                </li>
+              </ul>
+              <h4>Cooking instructions</h4>
+              <ol>
+                <li>
+                  Simmer the bones in water for 10 minutes. Drain, rinse the
+                  bones and pot, then return the bones to the pot with fresh
+                  water.
+                </li>
+                <li>
+                  Char the cut sides of the onion and ginger in a dry pan. Toast
+                  the spices briefly until fragrant, then add all three to the
+                  broth.
+                </li>
+                <li>
+                  Simmer gently for about 2½ hours, skimming the surface from
+                  time to time. Strain the broth and season with fish sauce,
+                  salt, and sugar.
+                </li>
+                <li>
+                  Prepare the noodles according to their package directions.
+                  Divide them and the raw sliced beef among serving bowls.
+                </li>
+                <li>
+                  Pour very hot broth over the beef. Serve with the herbs,
+                  sprouts, lime, chili, and green onions.
+                </li>
+              </ol>
+            </div>
+          </div>
+        </article>
+        <article
+          class="recipe-detail"
+          id="cha-gio-recipe"
+          aria-labelledby="cha-gio-title"
+        >
+          <div class="recipe-detail-layout">
+            <div class="recipe-detail-photo">
+              <img
+                src="cha%20gio.jpg"
+                alt="Golden crispy Vietnamese Chả Giò spring rolls"
+              />
+            </div>
+            <div class="recipe-detail-content">
+              <h3 id="cha-gio-title">
+                Chả Giò: Crispy Vietnamese Spring Rolls
+              </h3>
+              <p>
+                Chả Giò are crisp rice-paper rolls filled with pork, shrimp,
+                noodles, and vegetables, then fried until golden.
+              </p>
+              <ul class="recipe-facts">
+                <li><strong>Preparation:</strong> 30 minutes</li>
+                <li><strong>Cooking:</strong> 20 minutes</li>
+                <li><strong>Servings:</strong> About 16 rolls</li>
+                <li><strong>Difficulty:</strong> Medium</li>
+              </ul>
+              <h4>Ingredients</h4>
+              <ul>
+                <li>250 g ground pork and 100 g finely chopped shrimp</li>
+                <li>50 g glass noodles, soaked and cut into short lengths</li>
+                <li>1 carrot, grated, and 1 small shallot, finely chopped</li>
+                <li>1 tablespoon fish sauce and ground black pepper</li>
+                <li>16 rice paper wrappers and a little water for sealing</li>
+                <li>Neutral oil for frying</li>
+              </ul>
+              <h4>Cooking instructions</h4>
+              <ol>
+                <li>
+                  Mix the pork, shrimp, noodles, carrot, shallot, fish sauce,
+                  and pepper until evenly combined.
+                </li>
+                <li>
+                  Moisten one wrapper until pliable. Add a spoonful of filling,
+                  fold in the sides, roll tightly, and seal the edge with water.
+                </li>
+                <li>
+                  Fry the rolls in batches over medium heat, turning until crisp
+                  and golden and the filling is thoroughly cooked. Drain
+                  briefly.
+                </li>
+                <li>
+                  Serve warm with lettuce, fresh herbs, and a dipping sauce.
+                </li>
+              </ol>
+            </div>
+          </div>
+        </article>
+        <article
+          class="recipe-detail"
+          id="goi-cuon-recipe"
+          aria-labelledby="goi-cuon-title"
+        >
+          <div class="recipe-detail-layout">
+            <div class="recipe-detail-photo">
+              <img
+                src="goi%20cuon.jpg"
+                alt="Fresh Vietnamese Gỏi Cuốn rice paper rolls with shrimp and herbs"
+              />
+            </div>
+            <div class="recipe-detail-content">
+              <h3 id="goi-cuon-title">
+                Gỏi Cuốn: Fresh Vietnamese Summer Rolls
+              </h3>
+              <p>
+                Gỏi Cuốn are fresh rice-paper rolls filled with cooked shrimp,
+                noodles, crisp vegetables, and aromatic herbs, served with a
+                bright dipping sauce.
+              </p>
+              <ul class="recipe-facts">
+                <li><strong>Preparation:</strong> 30 minutes</li>
+                <li><strong>Cooking:</strong> 0 minutes</li>
+                <li><strong>Servings:</strong> 8 rolls</li>
+                <li><strong>Difficulty:</strong> Easy</li>
+              </ul>
+              <h4>Ingredients</h4>
+              <ul>
+                <li>8 rice paper wrappers</li>
+                <li>200 g cooked shrimp, peeled and halved lengthwise</li>
+                <li>150 g cooked rice vermicelli, cooled</li>
+                <li>8 small lettuce leaves, plus fresh mint and Thai basil</li>
+                <li>
+                  1 small carrot, cut into thin strips, and a handful of chives
+                </li>
+                <li>
+                  For a quick dip: 2 tablespoons fish sauce, 2 tablespoons lime
+                  juice, 1 tablespoon sugar, and 3 tablespoons warm water
+                </li>
+              </ul>
+              <h4>Cooking instructions</h4>
+              <ol>
+                <li>
+                  Stir together the fish sauce, lime juice, sugar, and warm
+                  water until the sugar dissolves.
+                </li>
+                <li>
+                  Dip a wrapper briefly in warm water and lay it flat. Place
+                  lettuce, noodles, carrot, and herbs near the lower edge.
+                </li>
+                <li>
+                  Fold the sides inward, roll once, add shrimp with the cut side
+                  facing up, then continue rolling snugly. Add chives before the
+                  final fold if desired.
+                </li>
+                <li>
+                  Repeat with the remaining wrappers and serve fresh with the
+                  dip.
+                </li>
+              </ol>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer class="site-footer">
+      <p>&copy; 2026 Taste of Asia</p>
+      <p>Created by Chau Vuong</p>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
